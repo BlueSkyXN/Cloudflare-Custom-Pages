@@ -504,7 +504,7 @@
             }
 
             .left-sec{
-                background-image: url('./1.jpg')!important;
+                background-color: #f8f9fa !important;
             }
         }
 
@@ -532,7 +532,7 @@
             }
 
             .left-sec{
-                background-image: url('./1.jpg')!important;
+                background-color: #f8f9fa !important;
             }
         }
 
@@ -543,7 +543,7 @@
         }
 
         .left-sec{
-            background-image: url('./1.jpg');
+            background-color: #f8f9fa;
             background-position: bottom;
             background-size: contain;
             background-repeat: no-repeat;
@@ -646,6 +646,11 @@
             margin-bottom: 0;
         }
 
+        p.sub-header {
+            font-size: 1.21rem;
+            margin: 5px 0px;
+        }
+
     @-webkit-keyframes bubbles { 33% { -webkit-transform: translateY(10px); transform: translateY(10px); } 66% { -webkit-transform: translateY(-10px); transform: translateY(-10px); } 100% { -webkit-transform: translateY(0); transform: translateY(0); } }
     @keyframes bubbles { 33% { -webkit-transform: translateY(10px); transform: translateY(10px); } 66% { -webkit-transform: translateY(-10px); transform: translateY(-10px); } 100% { -webkit-transform: translateY(0); transform: translateY(0); } }
     .bubbles { background-color: #404040; width:15px; height: 15px; margin:2px; border-radius:100%; -webkit-animation:bubbles 0.6s 0.07s infinite ease-in-out; animation:bubbles 0.6s 0.07s infinite ease-in-out; -webkit-animation-fill-mode:both; animation-fill-mode:both; display:inline-block; }
@@ -653,7 +658,7 @@
     </style>
     <style type="text/css">
 .right-sec{
-    background-image: url('./2.jpg');
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     background-size: 100% 100%;
 }
 </style>
@@ -665,13 +670,14 @@
             <div class="max-w-sm m-8 content-body">
                 <div class="text-black text-5xl md:text-15xl font-black">安全检查中...</div>
 
-                <p class="text-grey-darker text-2xl md:text-3xl mb-7 leading-normal">
-                    </p><p class="sub-header"><h1>正在进行自动安全检查，预计将会在5秒后重定向至您请求的页面。</h1></p>
-<p class="sub-header"><h1>请自行联系网站管理员</h1></p>
+                <div class="text-grey-darker text-2xl md:text-3xl mb-7 leading-normal">
+                    <p class="sub-header">正在进行自动安全检查，预计将会在5秒后重定向至您请求的页面。</p>
+                    <p class="sub-header">请自行联系网站管理员</p>
+                </div>
 
-
-                    <br><br>
+                <div class="mb-8">
                 ::IM_UNDER_ATTACK_BOX::
+                </div>
 
                  <div class="sub-footer">
                     <div class="w-full h-2 bg-grey-light my-3 md:my-6"></div>
